@@ -1,0 +1,2 @@
+# RAGPractise
+Loading RAG projects
